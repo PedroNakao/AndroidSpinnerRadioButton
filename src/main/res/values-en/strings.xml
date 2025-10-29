@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="qtd1">qtd1</string>
+    <string name="qtd2">qtd2</string>
+    <string name="qtd3">qtd3</string>
+    <string name="lancar">roll</string>
+</resources>

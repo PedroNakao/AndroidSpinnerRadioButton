@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="qtd1">1</string>
+    <string name="qtd2">2</string>
+    <string name="qtd3">3</string>
+    <string name="lancar">Lançar</string>
+</resources>
